@@ -1,0 +1,39 @@
+# Secretos: nunca al repo
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local de Claude Code (permisos y preferencias de tu máquina)
+.claude/settings.local.json
+
+# Archivos pesados: el cerebro es texto
+*.mp4
+*.mov
+*.wav
+*.m4a
+
+# Credenciales y sesiones locales (los secretos siguen fuera del cerebro)
+*.p12
+*.pfx
+*.keystore
+.envrc
+credentials.json
+credentials-*.json
+client_secret*.json
+*-token.json
+.cookies*
+cookies.txt
+.auth/
+playwright/.auth/
+.ssh/
+.aws/
+.gcp/
+.venv/
+__pycache__/
+*.pyc
